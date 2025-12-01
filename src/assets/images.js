@@ -1,0 +1,10 @@
+export { default as hero1 } from './hero1.jpg';
+export { default as hero2 } from './hero2.jpg';
+export { default as hero3 } from './hero3.jpg';
+export { default as hero4 } from './hero4.jpg';
+export { default as hero5 } from './hero5.jpg';
+export { default as hero6 } from './hero6.jpg';
+export { default as team2 } from './team2.jpg';
+export { default as team3 } from './team3.jpg';
+export { default as user1 } from './user1.jpg';
+export { default as user2 } from './user2.png';
