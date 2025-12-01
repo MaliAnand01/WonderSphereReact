@@ -1,4 +1,3 @@
-import "./app.css";
 import { Routes, Route } from "react-router-dom";
 import Layout from "../src/Layout";
 import About from "./Pages/About";
